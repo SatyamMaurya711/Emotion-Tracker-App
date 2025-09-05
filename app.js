@@ -15,12 +15,12 @@ let currentFilter = "daily";
 
 // ===== Mood sounds & effects =====
 const moodSounds = {
-  Happy: "./sounds/happy.mp3",
-  Sad: "./sounds/sad.mp3",
-  Angry: "./sounds/angry.mp3",
-  Frustrated: "./sounds/frustrated.mp3",
-  Love: "./sounds/love.mp3",
-  Quiet: "./sounds/quiet.mp3",
+  Happy: "./sounds/1.mp3",
+  Sad: "./sounds/1.mp3",
+  Angry: "./sounds/1.mp3",
+  Frustrated: "./sounds/1.mp3",
+  Love: "./sounds/1.mp3",
+  Quiet: "./sounds/1.mp3",
 };
 
 const moodEffects = {
