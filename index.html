@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily Emotion Tracker App</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="main">
+      <div class="header">
+        <h1>How's your mood today?</h1>
+      </div>
+
+      <div id="emoji">
+        <div class="emotes">
+          😊
+          <p class="emtheading">Happy</p>
+        </div>
+        <div class="emotes">
+          🥲
+          <p class="emtheading">Sad</p>
+        </div>
+        <div class="emotes">
+          😡
+          <p class="emtheading">Angry</p>
+        </div>
+        <div class="emotes">
+          😤
+          <p class="emtheading">Frustrated</p>
+        </div>
+        <div class="emotes">
+          🥰
+          <p class="emtheading">Love</p>
+        </div>
+        <div class="emotes">
+          😶
+          <p class="emtheading">Quiet</p>
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div id="filters">
+        <button class="filterBtn" data-period="daily">Daily</button>
+        <button class="filterBtn" data-period="weekly">Weekly</button>
+        <button class="filterBtn" data-period="monthly">Monthly</button>
+      </div>
+
+      <!-- Previous Moods -->
+      <div id="previousMoodsSection">
+        <h2>Previous Moods</h2>
+        <div id="storedMoods"></div>
+      </div>
+
+      <!-- Mood Analytics -->
+      <div id="moodAnalyticsSection">
+        <h2>Mood Analytics</h2>
+        <div id="moodStats"></div>
+      </div>
+    </div>
+
+    <!-- Popup -->
+    <div class="popup">
+      <div class="popup-content">
+        <p id="popuptext">Do you want to Save the Emoji for today?</p>
+        <button id="savebtn" class="pop">Save</button>
+        <button id="discardbtn" class="pop">Discard</button>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
